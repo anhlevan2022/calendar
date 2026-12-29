@@ -585,7 +585,7 @@ function printFoot() {
 }
 
 function showMonthSelect() {
-	var home = "http://www.anhlevan.tk/";
+	var home = "https://s-anhlevan.blogspot.com/";
 	window.open(home, "win2702", "menubar=yes,scrollbars=yes,status=yes,toolbar=yes,resizable=yes,location=yes");
 	//window.location = home;
 	//alertAbout();
@@ -621,6 +621,4 @@ function showVietCal() {
 	window.window.setTimeout("showVietCal()",5000);
 }
 
-
 //showVietCal();
-
